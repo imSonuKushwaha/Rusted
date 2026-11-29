@@ -1,0 +1,5 @@
+{
+  "INDEX.md": ["docs/ARCHITECTURE.md", "docs/DEVELOPMENT.md"],
+  "lexer.md": ["docs/lexer.md"],
+  "cli.md": ["docs/cli.md"]
+}

@@ -6,6 +6,14 @@
 .env.*
 !.env.example
 
+# Code graph index: local to each machine, holds absolute paths
+.code-review-graph/
+
+# Claude Code: share settings and skills, keep per-machine files local
+.claude/*
+!.claude/settings.json
+!.claude/skills/
+
 # OS / editor
 .DS_Store
 .idea/
