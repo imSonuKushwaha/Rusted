@@ -1,0 +1,18 @@
+[package]
+name = "rusted_cli"
+description = "Command-line interface for the Rusted JavaScript engine"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[[bin]]
+name = "rusted"
+path = "src/main.rs"
+
+[dependencies]
+rusted_lexer.workspace = true
+
+[lints]
+workspace = true

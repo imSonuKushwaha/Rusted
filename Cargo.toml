@@ -1,12 +1,22 @@
-[package]
-name = "rusted"
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+
+[workspace.package]
 version = "0.1.0"
-edition = "2021"
-description = "A small, memory-efficient JavaScript engine written in Rust"
+edition = "2024"
 license = "AGPL-3.0-only"
 repository = "https://github.com/imSonuKushwaha/Rusted"
+rust-version = "1.85"
 
-[dependencies]
+[workspace.dependencies]
+rusted_lexer = { path = "crates/rusted_lexer" }
+
+[workspace.lints.rust]
+missing_debug_implementations = "warn"
+
+[workspace.lints.clippy]
+all = { level = "warn", priority = -1 }
 
 [profile.release]
 opt-level = 3

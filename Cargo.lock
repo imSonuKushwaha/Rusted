@@ -3,5 +3,12 @@
 version = 4
 
 [[package]]
-name = "rusted"
+name = "rusted_cli"
+version = "0.1.0"
+dependencies = [
+ "rusted_lexer",
+]
+
+[[package]]
+name = "rusted_lexer"
 version = "0.1.0"
